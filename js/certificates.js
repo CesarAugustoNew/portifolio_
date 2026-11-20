@@ -13,8 +13,7 @@ const certificates = [
   { title: "Desenvolvedor Back-end", issuer: "SENAI", completed: "2026-06-18", hours: 160, file: "desenvolvedor-backend" },
   { title: "AWS Academy Cloud Architecting", issuer: "AWS Academy", completed: "2026-07-12", hours: 60, file: "aws-cloud-architecting" },
   { title: "React JS com TypeScript", issuer: "Udemy", completed: "2026-08-21", hours: 17.5, file: "react-typescript" },
-  { title: "PostgreSQL Completo do Zero ao Profissional", issuer: "Udemy", completed: "2026-11-01", hours: 9.5, file: "postgresql" },
-  { title: "Engenharia de Machine Learning e MLOps", issuer: "SENAI", completed: "2027-01-02", inProgress: true, file: "declaracao-matricula-machine-learning" }
+  { title: "Administrador de Banco de Dados (SQL Server)", issuer: "Udemy", completed: "2026-11-04", hours: 96.5, file: "dba-sql-server" }
 ];
 
 function formatCompleted(isoDate) {
